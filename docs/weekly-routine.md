@@ -11,6 +11,7 @@ A suggested 15–20 hour weekly allocation; adjust around work and personal comm
 | Learning and reflection | 1–2 | Weekly report |
 
 ## Rules of thumb
+
 - Keep one primary project and one small backup.
 - Prefer a small reviewed contribution over several unfinished branches.
 - Reserve time for review feedback; maintainers' response times are variable.
