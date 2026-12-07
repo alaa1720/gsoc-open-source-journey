@@ -7,6 +7,7 @@ Record evidence, not just activity. Keep entries factual and link every public i
 | YYYY-MM-DD | Project name | URL | What changed | What you learned | Merged / revised / pending |
 
 ## Before opening a PR
+
 - [ ] Read contribution guide and code of conduct
 - [ ] Reproduced the issue or verified the documentation gap
 - [ ] Discussed non-trivial scope with maintainers
